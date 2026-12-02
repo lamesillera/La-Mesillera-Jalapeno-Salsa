@@ -459,9 +459,9 @@ site:
   footerCredit:
     enabled: true
     prefix: Created by
-    haliteText: ""
+    haliteText: Halite Studio
     haliteUrl: ""
-    conjunction: ""
-    arrowheadText: Fintech Lab powered by Nusenda Credit Union
+    conjunction: "&"
+    arrowheadText: ArrowHead Center by Nusenda
     arrowheadUrl: https://arrowheadcenter.nmsu.edu/program/nusenda_fintech_lab/index.html
-    programLogo: /images/fintech-lab-logo.png
+    programLogo: images/fintech-lab-logo.png
