@@ -1,8 +1,6 @@
 meta:
   title: La Mesillera Jalapeño Salsa | Made in Las Cruces, NM
-  description: Jalapeño salsa made with authentic ingredients and flavors, from
-    Las Cruces, New Mexico. Tomato, jalapeño, garlic, lime. Call or text to
-    order, or ask your local store to carry it.
+  description: Jalapeño salsa made with authentic ingredients and flavors, from Las Cruces, New Mexico. Tomato, jalapeño, garlic, lime. Call or text to order, or ask your local store to carry it.
 business:
   name: La Mesillera Jalapeño Salsa
   slogan: A Taste of Home
@@ -10,31 +8,27 @@ business:
   email: LaMesilleraJalapenoSalsa@gmail.com
   city: Las Cruces
   state: NM
-  zip: "88007"
+  zip: '88007'
 hero:
   tag: Las Cruces, New Mexico
   headline: |-
     Jalapeño salsa with authentic ingredients and flavors,
     made the way home tastes.
   slogan: “A Taste of Home”
-  subtext: One recipe, made with authentic ingredients and flavors, pressed fresh
-    here in the Mesilla Valley.
+  subtext: One recipe, made with authentic ingredients and flavors, made fresh here in the Mesilla Valley.
   image: /images/IngredientsHIREZRB.png
-  imageAlt: Fresh tomato, jalapeño, garlic and lime, the four ingredients of La
-    Mesillera salsa
+  imageAlt: Fresh tomato, jalapeño, garlic and lime, the four ingredients of La Mesillera salsa
   primaryCta:
     label: Order by Phone
   secondaryCta:
     label: Stock Our Salsa
 badges:
   - Authentic Ingredients & Flavors
-  - Pressed Fresh
+  - Made Fresh
   - Made in Las Cruces, NM
 product:
   title: One salsa. Done right.
-  description: "We make one thing and we make it well: a jalapeño salsa with a
-    little kick and a lot of flavor. Heat that hits just right, without the
-    burn."
+  description: 'We make one thing and we make it well: a jalapeño salsa with a little kick and a lot of flavor. Heat that hits just right, without the burn.'
   image: /images/SalsaJarRBTBRB.png
   imageAlt: Jar of La Mesillera jalapeño salsa
   highlights:
@@ -42,12 +36,10 @@ product:
     - For Salsa Lovers Who Like It Just Perfect
     - A Little Kick, a Lot of Flavor!
     - Heat that hits just right
-  note: Professionally bottled and shelf-stable, so every jar tastes the same as
-    the last.
+  note: Professionally bottled and shelf-stable, so every jar tastes the same as the last.
 ingredients:
   title: Four ingredients. That's it.
-  subtitle: Everything in the jar, nothing you can't pronounce. Best with a big
-    bowl of chips.
+  subtitle: Everything in the jar, nothing you can't pronounce. Best with a big bowl of chips.
   items:
     - name: Tomato
       description: The ripe, red base of every jar.
@@ -67,21 +59,16 @@ ingredients:
       imageAlt: Fresh lime cut in half
 whereToBuy:
   title: Where to find it
-  intro: We're a small operation today, and growing. Here's how to get a jar right
-    now.
+  intro: We're a small operation today, and growing. Here's how to get a jar right now.
   options:
     - title: Order direct
-      description: Call or text 575-449-6063 and we'll set you up. Local pickup in Las
-        Cruces, NM.
+      description: Call or text 575-449-6063 and we'll set you up. Local pickup in Las Cruces, NM.
     - title: Local shelves
-      description: We're working on bringing La Mesillera to stores and markets around
-        the Mesilla Valley. Check back soon.
-  note: Don't see us at your favorite store? Ask them to carry La Mesillera, or
-    let us know and we'll reach out.
+      description: We're working on bringing La Mesillera to stores and markets around the Mesilla Valley. Check back soon.
+  note: Don't see us at your favorite store? Ask them to carry La Mesillera, or let us know and we'll reach out.
 stock:
   title: Carry La Mesillera in your store
-  body: Just one product to carry — simple to order, easy to reorder, and always
-    the same great salsa. We'd love to see La Mesillera on your shelf.
+  body: Just one product to carry — simple to order, easy to reorder, and always the same great salsa. We'd love to see La Mesillera on your shelf.
   points:
     - Shelf-stable and ready for retail
     - Produced in a commercial facility in Las Cruces
