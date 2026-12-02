@@ -70,47 +70,13 @@ project:
         - footer
 site:
   type: product
-  bilingual: true
+  bilingual: false
   i18n:
     es:
-      business.slogan: Un Sabor de Casa
       nav.links.0.label: La Salsa
       nav.links.1.label: Ingredientes
       nav.links.2.label: Dónde Comprar
       nav.links.3.label: Para Tiendas
-      hero.tag: Las Cruces, Nuevo México
-      hero.headline: |-
-        Salsa de jalapeño con ingredientes y sabores auténticos,
-        hecha como sabe el hogar.
-      hero.slogan: «Un Sabor de Casa»
-      hero.subtext: Una sola receta, hecha con ingredientes y sabores auténticos,
-        preparada fresca aquí en el Valle de Mesilla.
-      hero.primaryCta.label: Ordenar por Teléfono
-      hero.secondaryCta.label: Vende Nuestra Salsa
-      badges.0: Ingredientes y Sabores Auténticos
-      badges.1: Recién Prensada
-      badges.2: Hecha en Las Cruces, NM
-      product.title: Una salsa. Hecha bien.
-      product.description: "Hacemos una sola cosa y la hacemos bien: una salsa de
-        jalapeño con un poco de picor y mucho sabor. Un picante en su punto, sin
-        quemar."
-      product.highlights.0: ¡Saborea el picante sin que te queme!
-      product.highlights.1: Para los amantes de la salsa que la quieren justa y perfecta
-      product.highlights.2: ¡Un poco de picor, mucho sabor!
-      product.highlights.3: Un picante en su punto
-      product.note: Embotellada profesionalmente y estable en anaquel, para que cada
-        frasco sepa igual que el anterior.
-      ingredients.title: Cuatro ingredientes. Nada más.
-      ingredients.subtitle: Todo lo que hay en el frasco, nada que no puedas
-        pronunciar. Mejor con un buen plato de totopos.
-      ingredients.items.0.name: Tomate
-      ingredients.items.0.description: La base roja y madura de cada frasco.
-      ingredients.items.1.name: Jalapeño
-      ingredients.items.1.description: El picor. Picante verde y fresco, en su punto.
-      ingredients.items.2.name: Ajo
-      ingredients.items.2.description: Calidez y profundidad en cada bocado.
-      ingredients.items.3.name: Limón
-      ingredients.items.3.description: Un toque cítrico para rematar.
       story.title: La receta detrás de La Mesillera
       story.paragraphs.0: La Mesillera nació en la cocina de Terry Evaro en Las
         Cruces, Nuevo México. Es una receta familiar hecha para los amantes de
@@ -119,26 +85,6 @@ site:
         productor de alimentos comercial aquí mismo en Las Cruces. La misma
         receta, los mismos ingredientes, hechos con estándares comerciales de
         seguridad alimentaria. Un sabor de casa, en cada frasco.
-      whereToBuy.title: Dónde encontrarla
-      whereToBuy.intro: Hoy somos una operación pequeña, y estamos creciendo. Así
-        puedes conseguir un frasco ahora mismo.
-      whereToBuy.options.0.title: Ordena directo
-      whereToBuy.options.0.description: Llama o manda mensaje al 575-449-6063 y te
-        ayudamos. Recogida local en Las Cruces, NM.
-      whereToBuy.options.1.title: En tiendas locales
-      whereToBuy.options.1.description: Estamos trabajando para llevar La Mesillera a
-        tiendas y mercados por todo el Valle de Mesilla. Vuelve pronto.
-      whereToBuy.note: ¿No nos ves en tu tienda favorita? Pídeles que vendan La
-        Mesillera, o avísanos y nos comunicamos.
-      stock.title: Vende La Mesillera en tu tienda
-      stock.body: Un solo producto que vender — fácil de pedir, fácil de resurtir, y
-        siempre la misma gran salsa. Nos encantaría ver La Mesillera en tu
-        anaquel.
-      stock.points.0: Estable en anaquel y lista para la venta
-      stock.points.1: Producida en una instalación comercial en Las Cruces
-      stock.points.2: Una sola salsa, fácil de pedir y resurtir
-      stock.cta.label: Habla con Terry
-      stock.note: O escribe a LaMesilleraJalapenoSalsa@gmail.com y te respondemos.
       contact.title: Salúdanos
       contact.body: Preguntas, pedidos, o solo para hablar de salsa. Nos encantaría
         saber de ti.
@@ -210,11 +156,78 @@ site:
       notFound.body: Esa página no está en este sitio. Vuelve al inicio para ver la
         salsa, los ingredientes y dónde comprarla.
       labels.backToHome: Volver al inicio
+      business.slogan: Un Sabor de Casa
+      hero.tag: Las Cruces, Nuevo México
+      hero.headline: |-
+        Salsa de jalapeño con ingredientes y sabores auténticos,
+        hecha como sabe el hogar.
+      hero.slogan: «Un Sabor de Casa»
+      hero.subtext: Una sola receta, hecha con ingredientes y sabores auténticos,
+        preparada fresca aquí en el Valle de Mesilla.
+      hero.primaryCta.label: Ordenar por Teléfono
+      hero.secondaryCta.label: Vende Nuestra Salsa
+      badges.0: Ingredientes y Sabores Auténticos
+      badges.1: Recién Prensada
+      badges.2: Hecha en Las Cruces, NM
+      product.title: Una salsa. Hecha bien.
+      product.description: "Hacemos una sola cosa y la hacemos bien: una salsa de
+        jalapeño con un poco de picor y mucho sabor. Un picante en su punto, sin
+        quemar."
+      product.highlights.0: ¡Saborea el picante sin que te queme!
+      product.highlights.1: Para los amantes de la salsa que la quieren justa y perfecta
+      product.highlights.2: ¡Un poco de picor, mucho sabor!
+      product.highlights.3: Un picante en su punto
+      product.note: Embotellada profesionalmente y estable en anaquel, para que cada
+        frasco sepa igual que el anterior.
+      ingredients.title: Cuatro ingredientes. Nada más.
+      ingredients.subtitle: Todo lo que hay en el frasco, nada que no puedas
+        pronunciar. Mejor con un buen plato de totopos.
+      ingredients.items.0.name: Tomate
+      ingredients.items.0.description: La base roja y madura de cada frasco.
+      ingredients.items.1.name: Jalapeño
+      ingredients.items.1.description: El picor. Picante verde y fresco, en su punto.
+      ingredients.items.2.name: Ajo
+      ingredients.items.2.description: Calidez y profundidad en cada bocado.
+      ingredients.items.3.name: Limón
+      ingredients.items.3.description: Un toque cítrico para rematar.
+      whereToBuy.title: Dónde encontrarla
+      whereToBuy.intro: Hoy somos una operación pequeña, y estamos creciendo. Así
+        puedes conseguir un frasco ahora mismo.
+      whereToBuy.options.0.title: Ordena directo
+      whereToBuy.options.0.description: Llama o manda mensaje al 575-449-6063 y te
+        ayudamos. Recogida local en Las Cruces, NM.
+      whereToBuy.options.1.title: En tiendas locales
+      whereToBuy.options.1.description: Estamos trabajando para llevar La Mesillera a
+        tiendas y mercados por todo el Valle de Mesilla. Vuelve pronto.
+      whereToBuy.note: ¿No nos ves en tu tienda favorita? Pídeles que vendan La
+        Mesillera, o avísanos y nos comunicamos.
+      stock.title: Vende La Mesillera en tu tienda
+      stock.body: Un solo producto que vender — fácil de pedir, fácil de resurtir, y
+        siempre la misma gran salsa. Nos encantaría ver La Mesillera en tu
+        anaquel.
+      stock.points.0: Estable en anaquel y lista para la venta
+      stock.points.1: Producida en una instalación comercial en Las Cruces
+      stock.points.2: Una sola salsa, fácil de pedir y resurtir
+      stock.cta.label: Habla con Terry
+      stock.note: O escribe a LaMesilleraJalapenoSalsa@gmail.com y te respondemos.
+  business:
+    facebookUrl: https://www.facebook.com/
+    phoneTel: "5754496063"
+  ingredients:
+    image: ""
+    imageAlt: Tortilla chips with a bowl of La Mesillera jalapeño salsa
+  story:
+    title: The recipe behind La Mesillera
+    paragraphs:
+      - La Mesillera started in Terry Evaro's kitchen in Las Cruces, New Mexico.
+        It's a family recipe made for salsa lovers who like it just perfect.
+      - Every jar is pressed for us by The Fresh Chile Co., a commercial food
+        producer right here in Las Cruces. Same recipe, same ingredients, made
+        to commercial food-safety standards. A taste of home, in every jar.
+  contact:
+    title: Say hello
+    body: Questions, orders, or just salsa talk. We'd love to hear from you.
   meta:
-    title: La Mesillera Jalapeño Salsa | Made in Las Cruces, NM
-    description: Jalapeño salsa made with authentic ingredients and flavors, from
-      Las Cruces, New Mexico. Tomato, jalapeño, garlic, lime. Call or text to
-      order, or ask your local store to carry it.
     favicon: /images/logo.png
   integrations:
     customDomain: lamesillerajalapenosalsa.com
@@ -228,16 +241,6 @@ site:
     colorAccent: "#d33a11"
     colorBackground: "#f7db9a"
     colorSurface: "#fdd566"
-  business:
-    name: La Mesillera Jalapeño Salsa
-    slogan: A Taste of Home
-    phone: 575-449-6063
-    phoneTel: "5754496063"
-    email: LaMesilleraJalapenoSalsa@gmail.com
-    city: Las Cruces
-    state: NM
-    zip: "88007"
-    facebookUrl: https://www.facebook.com/
   nav:
     logo: /images/wordmark.png
     links:
@@ -251,101 +254,15 @@ site:
         href: stock.html
     logoShape: natural
   hero:
-    tag: Las Cruces, New Mexico
-    headline: |-
-      Jalapeño salsa with authentic ingredients and flavors,
-      made the way home tastes.
-    slogan: “A Taste of Home”
-    subtext: One recipe, made with authentic ingredients and flavors, pressed fresh
-      here in the Mesilla Valley.
-    image: /images/IngredientsHIREZRB.png
-    imageAlt: Fresh tomato, jalapeño, garlic and lime, the four ingredients of La
-      Mesillera salsa
     divider: /images/ChipsAndSalsaRB.png
     dividerScale: "50"
     primaryCta:
-      label: Order by Phone
       href: tel:5754496063
     secondaryCta:
-      label: Stock Our Salsa
       href: stock.html
-  badges:
-    - Authentic Ingredients & Flavors
-    - Pressed Fresh
-    - Made in Las Cruces, NM
-  product:
-    title: One salsa. Done right.
-    description: "We make one thing and we make it well: a jalapeño salsa with a
-      little kick and a lot of flavor. Heat that hits just right, without the
-      burn."
-    image: /images/SalsaJarRBTBRB.png
-    imageAlt: Jar of La Mesillera jalapeño salsa
-    highlights:
-      - Taste the Heat Without the Burn!
-      - For Salsa Lovers Who Like It Just Perfect
-      - A Little Kick, a Lot of Flavor!
-      - Heat that hits just right
-    note: Professionally bottled and shelf-stable, so every jar tastes the same as
-      the last.
-  ingredients:
-    title: Four ingredients. That's it.
-    subtitle: Everything in the jar, nothing you can't pronounce. Best with a big
-      bowl of chips.
-    image: ""
-    imageAlt: Tortilla chips with a bowl of La Mesillera jalapeño salsa
-    items:
-      - name: Tomato
-        description: The ripe, red base of every jar.
-        image: /images/TomatoRB.png
-        imageAlt: Fresh ripe tomato
-      - name: Jalapeño
-        description: The kick. Fresh green heat that hits just right.
-        image: /images/JalapenoRB.png
-        imageAlt: Fresh green jalapeño pepper
-      - name: Garlic
-        description: Warmth and depth in every bite.
-        image: /images/GarlicRB.png
-        imageAlt: Bulb of fresh garlic
-      - name: Lime
-        description: A squeeze of bright to finish it off.
-        image: /images/LimeRB.png
-        imageAlt: Fresh lime cut in half
-  story:
-    title: The recipe behind La Mesillera
-    paragraphs:
-      - La Mesillera started in Terry Evaro's kitchen in Las Cruces, New Mexico.
-        It's a family recipe made for salsa lovers who like it just perfect.
-      - Every jar is pressed for us by The Fresh Chile Co., a commercial food
-        producer right here in Las Cruces. Same recipe, same ingredients, made
-        to commercial food-safety standards. A taste of home, in every jar.
-  whereToBuy:
-    title: Where to find it
-    intro: We're a small operation today, and growing. Here's how to get a jar right
-      now.
-    options:
-      - title: Order direct
-        description: Call or text 575-449-6063 and we'll set you up. Local pickup in Las
-          Cruces, NM.
-      - title: Local shelves
-        description: We're working on bringing La Mesillera to stores and markets around
-          the Mesilla Valley. Check back soon.
-    note: Don't see us at your favorite store? Ask them to carry La Mesillera, or
-      let us know and we'll reach out.
   stock:
-    title: Carry La Mesillera in your store
-    body: Just one product to carry — simple to order, easy to reorder, and always
-      the same great salsa. We'd love to see La Mesillera on your shelf.
-    points:
-      - Shelf-stable and ready for retail
-      - Produced in a commercial facility in Las Cruces
-      - One salsa, simple to order and reorder
     cta:
-      label: Talk to Terry
       href: tel:5754496063
-    note: Or email LaMesilleraJalapenoSalsa@gmail.com and we'll get back to you.
-  contact:
-    title: Say hello
-    body: Questions, orders, or just salsa talk. We'd love to hear from you.
   privacy:
     title: Privacy Policy
     updated: "Last updated: July 2026"
@@ -419,7 +336,6 @@ site:
         href: buy.html
       - label: Stock Us
         href: stock.html
-    copyright: © 2026 La Mesillera Jalapeño Salsa · Las Cruces, NM 88007
   imageDisplay:
     hero.divider:
       objectPosition: 50% 50%

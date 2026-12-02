@@ -7,12 +7,10 @@ business:
   name: La Mesillera Jalapeño Salsa
   slogan: A Taste of Home
   phone: 575-449-6063
-  phoneTel: "5754496063"
   email: LaMesilleraJalapenoSalsa@gmail.com
   city: Las Cruces
   state: NM
   zip: "88007"
-  facebookUrl: https://www.facebook.com/
 hero:
   tag: Las Cruces, New Mexico
   headline: |-
@@ -50,8 +48,6 @@ ingredients:
   title: Four ingredients. That's it.
   subtitle: Everything in the jar, nothing you can't pronounce. Best with a big
     bowl of chips.
-  image: ""
-  imageAlt: Tortilla chips with a bowl of La Mesillera jalapeño salsa
   items:
     - name: Tomato
       description: The ripe, red base of every jar.
@@ -69,14 +65,6 @@ ingredients:
       description: A squeeze of bright to finish it off.
       image: /images/LimeRB.png
       imageAlt: Fresh lime cut in half
-story:
-  title: The recipe behind La Mesillera
-  paragraphs:
-    - La Mesillera started in Terry Evaro's kitchen in Las Cruces, New Mexico.
-      It's a family recipe made for salsa lovers who like it just perfect.
-    - Every jar is pressed for us by The Fresh Chile Co., a commercial food
-      producer right here in Las Cruces. Same recipe, same ingredients, made to
-      commercial food-safety standards. A taste of home, in every jar.
 whereToBuy:
   title: Where to find it
   intro: We're a small operation today, and growing. Here's how to get a jar right
@@ -101,8 +89,5 @@ stock:
   cta:
     label: Talk to Terry
   note: Or email LaMesilleraJalapenoSalsa@gmail.com and we'll get back to you.
-contact:
-  title: Say hello
-  body: Questions, orders, or just salsa talk. We'd love to hear from you.
 footer:
   copyright: © 2026 La Mesillera Jalapeño Salsa · Las Cruces, NM 88007

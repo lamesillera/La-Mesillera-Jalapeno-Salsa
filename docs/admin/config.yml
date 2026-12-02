@@ -37,10 +37,7 @@ collections:
                 label: Slogan
                 widget: string
               - name: phone
-                label: Phone (display)
-                widget: string
-              - name: phoneTel
-                label: Phone (dial)
+                label: Phone
                 widget: string
               - name: email
                 label: Email
@@ -54,10 +51,6 @@ collections:
               - name: zip
                 label: ZIP
                 widget: string
-              - name: facebookUrl
-                label: Facebook URL
-                widget: string
-                required: false
           - name: hero
             label: Hero
             widget: object
@@ -77,6 +70,7 @@ collections:
               - name: image
                 label: Hero photo
                 widget: image
+                required: false
               - name: imageAlt
                 label: Hero photo alt text
                 widget: string
@@ -115,6 +109,7 @@ collections:
               - name: image
                 label: Product photo
                 widget: image
+                required: false
               - name: imageAlt
                 label: Product photo alt text
                 widget: string
@@ -139,12 +134,6 @@ collections:
               - name: subtitle
                 label: Subtitle
                 widget: text
-              - name: image
-                label: Photo
-                widget: image
-              - name: imageAlt
-                label: Photo alt text
-                widget: string
               - name: items
                 label: Items
                 widget: list
@@ -159,24 +148,10 @@ collections:
                   - name: image
                     label: Photo
                     widget: image
+                    required: false
                   - name: imageAlt
                     label: Photo alt text
                     widget: string
-          - name: story
-            label: Story
-            widget: object
-            fields:
-              - name: title
-                label: Title
-                widget: string
-              - name: paragraphs
-                label: Paragraphs
-                widget: list
-                required: false
-                field:
-                  name: item
-                  label: Paragraphs
-                  widget: text
           - name: whereToBuy
             label: Where to buy
             widget: object
@@ -228,16 +203,6 @@ collections:
                     widget: string
               - name: note
                 label: Note
-                widget: text
-          - name: contact
-            label: Contact
-            widget: object
-            fields:
-              - name: title
-                label: Title
-                widget: string
-              - name: body
-                label: Body
                 widget: text
           - name: footer
             label: Footer
