@@ -1,0 +1,108 @@
+meta:
+  title: La Mesillera Jalapeño Salsa | Made in Las Cruces, NM
+  description: Jalapeño salsa made with authentic ingredients and flavors, from
+    Las Cruces, New Mexico. Tomato, jalapeño, garlic, lime. Call or text to
+    order, or ask your local store to carry it.
+business:
+  name: La Mesillera Jalapeño Salsa
+  slogan: A Taste of Home
+  phone: 575-449-6063
+  phoneTel: "5754496063"
+  email: LaMesilleraJalapenoSalsa@gmail.com
+  city: Las Cruces
+  state: NM
+  zip: "88007"
+  facebookUrl: https://www.facebook.com/
+hero:
+  tag: Las Cruces, New Mexico
+  headline: |-
+    Jalapeño salsa with authentic ingredients and flavors,
+    made the way home tastes.
+  slogan: “A Taste of Home”
+  subtext: One recipe, made with authentic ingredients and flavors, pressed fresh
+    here in the Mesilla Valley.
+  image: /images/IngredientsHIREZRB.png
+  imageAlt: Fresh tomato, jalapeño, garlic and lime, the four ingredients of La
+    Mesillera salsa
+  primaryCta:
+    label: Order by Phone
+  secondaryCta:
+    label: Stock Our Salsa
+badges:
+  - Authentic Ingredients & Flavors
+  - Pressed Fresh
+  - Made in Las Cruces, NM
+product:
+  title: One salsa. Done right.
+  description: "We make one thing and we make it well: a jalapeño salsa with a
+    little kick and a lot of flavor. Heat that hits just right, without the
+    burn."
+  image: /images/SalsaJarRBTBRB.png
+  imageAlt: Jar of La Mesillera jalapeño salsa
+  highlights:
+    - Taste the Heat Without the Burn!
+    - For Salsa Lovers Who Like It Just Perfect
+    - A Little Kick, a Lot of Flavor!
+    - Heat that hits just right
+  note: Professionally bottled and shelf-stable, so every jar tastes the same as
+    the last.
+ingredients:
+  title: Four ingredients. That's it.
+  subtitle: Everything in the jar, nothing you can't pronounce. Best with a big
+    bowl of chips.
+  image: ""
+  imageAlt: Tortilla chips with a bowl of La Mesillera jalapeño salsa
+  items:
+    - name: Tomato
+      description: The ripe, red base of every jar.
+      image: /images/TomatoRB.png
+      imageAlt: Fresh ripe tomato
+    - name: Jalapeño
+      description: The kick. Fresh green heat that hits just right.
+      image: /images/JalapenoRB.png
+      imageAlt: Fresh green jalapeño pepper
+    - name: Garlic
+      description: Warmth and depth in every bite.
+      image: /images/GarlicRB.png
+      imageAlt: Bulb of fresh garlic
+    - name: Lime
+      description: A squeeze of bright to finish it off.
+      image: /images/LimeRB.png
+      imageAlt: Fresh lime cut in half
+story:
+  title: The recipe behind La Mesillera
+  paragraphs:
+    - La Mesillera started in Terry Evaro's kitchen in Las Cruces, New Mexico.
+      It's a family recipe made for salsa lovers who like it just perfect.
+    - Every jar is pressed for us by The Fresh Chile Co., a commercial food
+      producer right here in Las Cruces. Same recipe, same ingredients, made to
+      commercial food-safety standards. A taste of home, in every jar.
+whereToBuy:
+  title: Where to find it
+  intro: We're a small operation today, and growing. Here's how to get a jar right
+    now.
+  options:
+    - title: Order direct
+      description: Call or text 575-449-6063 and we'll set you up. Local pickup in Las
+        Cruces, NM.
+    - title: Local shelves
+      description: We're working on bringing La Mesillera to stores and markets around
+        the Mesilla Valley. Check back soon.
+  note: Don't see us at your favorite store? Ask them to carry La Mesillera, or
+    let us know and we'll reach out.
+stock:
+  title: Carry La Mesillera in your store
+  body: Just one product to carry — simple to order, easy to reorder, and always
+    the same great salsa. We'd love to see La Mesillera on your shelf.
+  points:
+    - Shelf-stable and ready for retail
+    - Produced in a commercial facility in Las Cruces
+    - One salsa, simple to order and reorder
+  cta:
+    label: Talk to Terry
+  note: Or email LaMesilleraJalapenoSalsa@gmail.com and we'll get back to you.
+contact:
+  title: Say hello
+  body: Questions, orders, or just salsa talk. We'd love to hear from you.
+footer:
+  copyright: © 2026 La Mesillera Jalapeño Salsa · Las Cruces, NM 88007

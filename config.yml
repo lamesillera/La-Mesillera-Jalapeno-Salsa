@@ -219,6 +219,7 @@ site:
   integrations:
     customDomain: lamesillerajalapenosalsa.com
     googleAnalyticsId: G-49THWE6WQS
+    cmsEnabled: true
   theme:
     fontDisplay: Bitter
     fontBody: Cabin

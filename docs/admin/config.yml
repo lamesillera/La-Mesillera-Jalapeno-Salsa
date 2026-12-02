@@ -1,0 +1,248 @@
+backend:
+  name: github
+  repo: lamesillera/La-Mesillera-Jalapeno-Salsa
+  branch: main
+  base_url: https://sveltia-cms-auth.halitestudio.workers.dev
+site_url: https://lamesillerajalapenosalsa.com
+display_url: https://lamesillerajalapenosalsa.com
+site_id: lamesillerajalapenosalsa.com
+media_folder: public/images
+public_folder: /images
+collections:
+  - name: content
+    label: Site content
+    files:
+      - name: site
+        label: La Mesillera Jalapeño Salsa | Made in Las Cruces, NM
+        file: content.yml
+        fields:
+          - name: meta
+            label: Basics
+            widget: object
+            fields:
+              - name: title
+                label: Site title
+                widget: string
+              - name: description
+                label: Description
+                widget: text
+          - name: business
+            label: Business details
+            widget: object
+            fields:
+              - name: name
+                label: Business name
+                widget: string
+              - name: slogan
+                label: Slogan
+                widget: string
+              - name: phone
+                label: Phone (display)
+                widget: string
+              - name: phoneTel
+                label: Phone (dial)
+                widget: string
+              - name: email
+                label: Email
+                widget: string
+              - name: city
+                label: City
+                widget: string
+              - name: state
+                label: State
+                widget: string
+              - name: zip
+                label: ZIP
+                widget: string
+              - name: facebookUrl
+                label: Facebook URL
+                widget: string
+                required: false
+          - name: hero
+            label: Hero
+            widget: object
+            fields:
+              - name: tag
+                label: Tag line
+                widget: string
+              - name: headline
+                label: Headline
+                widget: text
+              - name: slogan
+                label: Slogan
+                widget: string
+              - name: subtext
+                label: Subtext
+                widget: text
+              - name: image
+                label: Hero photo
+                widget: image
+              - name: imageAlt
+                label: Hero photo alt text
+                widget: string
+              - name: primaryCta
+                label: Primary button
+                widget: object
+                fields:
+                  - name: label
+                    label: Label
+                    widget: string
+              - name: secondaryCta
+                label: Secondary button
+                widget: object
+                fields:
+                  - name: label
+                    label: Label
+                    widget: string
+          - name: badges
+            label: Badges
+            widget: list
+            required: false
+            field:
+              name: item
+              label: Badges
+              widget: string
+          - name: product
+            label: Product
+            widget: object
+            fields:
+              - name: title
+                label: Title
+                widget: string
+              - name: description
+                label: Description
+                widget: text
+              - name: image
+                label: Product photo
+                widget: image
+              - name: imageAlt
+                label: Product photo alt text
+                widget: string
+              - name: highlights
+                label: Highlights
+                widget: list
+                required: false
+                field:
+                  name: item
+                  label: Highlights
+                  widget: string
+              - name: note
+                label: Note
+                widget: text
+          - name: ingredients
+            label: Ingredients
+            widget: object
+            fields:
+              - name: title
+                label: Title
+                widget: string
+              - name: subtitle
+                label: Subtitle
+                widget: text
+              - name: image
+                label: Photo
+                widget: image
+              - name: imageAlt
+                label: Photo alt text
+                widget: string
+              - name: items
+                label: Items
+                widget: list
+                required: false
+                fields:
+                  - name: name
+                    label: Name
+                    widget: string
+                  - name: description
+                    label: Description
+                    widget: text
+                  - name: image
+                    label: Photo
+                    widget: image
+                  - name: imageAlt
+                    label: Photo alt text
+                    widget: string
+          - name: story
+            label: Story
+            widget: object
+            fields:
+              - name: title
+                label: Title
+                widget: string
+              - name: paragraphs
+                label: Paragraphs
+                widget: list
+                required: false
+                field:
+                  name: item
+                  label: Paragraphs
+                  widget: text
+          - name: whereToBuy
+            label: Where to buy
+            widget: object
+            fields:
+              - name: title
+                label: Title
+                widget: string
+              - name: intro
+                label: Intro
+                widget: text
+              - name: options
+                label: Options
+                widget: list
+                required: false
+                fields:
+                  - name: title
+                    label: Title
+                    widget: string
+                  - name: description
+                    label: Description
+                    widget: text
+              - name: note
+                label: Note
+                widget: text
+          - name: stock
+            label: Stock us
+            widget: object
+            fields:
+              - name: title
+                label: Title
+                widget: string
+              - name: body
+                label: Body
+                widget: text
+              - name: points
+                label: Points
+                widget: list
+                required: false
+                field:
+                  name: item
+                  label: Points
+                  widget: string
+              - name: cta
+                label: Button
+                widget: object
+                fields:
+                  - name: label
+                    label: Label
+                    widget: string
+              - name: note
+                label: Note
+                widget: text
+          - name: contact
+            label: Contact
+            widget: object
+            fields:
+              - name: title
+                label: Title
+                widget: string
+              - name: body
+                label: Body
+                widget: text
+          - name: footer
+            label: Footer
+            widget: object
+            fields:
+              - name: copyright
+                label: Copyright
+                widget: string
